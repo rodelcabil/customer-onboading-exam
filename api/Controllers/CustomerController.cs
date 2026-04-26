@@ -8,6 +8,7 @@ namespace api.Controllers
     {
 
         private readonly CustomerService _service;
+        private static int _callCount = 0;
 
         public CustomerController(CustomerService service)
         {

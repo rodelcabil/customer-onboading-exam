@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Rodel E. Cabil\\technicalexam\\api\\api.csproj": {}
+    "E:\\Clone\\customer-onboading-exam\\api\\api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Rodel E. Cabil\\technicalexam\\api\\api.csproj": {
+    "E:\\Clone\\customer-onboading-exam\\api\\api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Rodel E. Cabil\\technicalexam\\api\\api.csproj",
+        "projectUniqueName": "E:\\Clone\\customer-onboading-exam\\api\\api.csproj",
         "projectName": "api",
-        "projectPath": "C:\\Users\\Rodel E. Cabil\\technicalexam\\api\\api.csproj",
+        "projectPath": "E:\\Clone\\customer-onboading-exam\\api\\api.csproj",
         "packagesPath": "C:\\Users\\Rodel E. Cabil\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Rodel E. Cabil\\technicalexam\\api\\obj\\",
+        "outputPath": "E:\\Clone\\customer-onboading-exam\\api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Rodel E. Cabil\\AppData\\Roaming\\NuGet\\NuGet.Config",
